@@ -1,0 +1,20 @@
+ema-lightning-onnx
+
+This repository redistributes converted forms of the following works, each under the
+Apache License, Version 2.0:
+
+EMA Lightning
+  Copyright Canberk Aslan
+  https://github.com/canberk7/ema-lightning
+  https://huggingface.co/canberkkkkkk/ema-lightning (revision 3c51fe462edc70a6ae5c120f864efb272c44cc9f)
+  Modification: the weights are exported unchanged from PyTorch to ONNX (opset 17) as three
+  graphs (text, sound, decode); aten::expm1 is expressed as exp(x) - 1.
+
+normalizer-tr 0.4.0
+  Copyright Erdem Tuna
+  https://github.com/erdemtuna/normalizer-tr
+  Modification: none to the library; compiled to WebAssembly behind a small C-ABI wrapper
+  (src/normalizer-tr-wasm).
+
+normalizer-tr depends on the Rust crates regex, unicode-normalization and unicode-segmentation
+(MIT OR Apache-2.0), which are compiled into wasm/normalizer_tr.wasm.

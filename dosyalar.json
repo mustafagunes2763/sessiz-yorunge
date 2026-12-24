@@ -1,0 +1,698 @@
+{
+"kod": {
+"icons/icon-192.png": [
+38721,
+"2309fa1f2552"
+],
+"icons/icon-512.png": [
+228343,
+"dc72b65f0426"
+],
+"index.html": [
+20278,
+"11758b24e3f1"
+],
+"js/assets.js": [
+7173,
+"7b54caea6b8e"
+],
+"js/audio.js": [
+5901,
+"1f375c915583"
+],
+"js/fx.js": [
+17037,
+"d34a1f80a9ee"
+],
+"js/game.js": [
+43138,
+"f302142b13c4"
+],
+"js/hud.js": [
+17269,
+"f776a82dc21b"
+],
+"js/input.js": [
+7122,
+"cadc6e428e50"
+],
+"js/lines.js": [
+4576,
+"0c19afc53608"
+],
+"js/main.js": [
+22109,
+"ed71a813ddce"
+],
+"js/mats.js": [
+11982,
+"bad69382b5cb"
+],
+"js/missions.js": [
+19530,
+"ed0a0dc423f3"
+],
+"js/offline.js": [
+3953,
+"b20c5e1e3d73"
+],
+"js/render.js": [
+8163,
+"b69e1ef763c1"
+],
+"js/sky.js": [
+25339,
+"afd6bd93b935"
+],
+"js/world.js": [
+16398,
+"ae1e0c00bf97"
+],
+"manifest.webmanifest": [
+1172,
+"4de63eef56f0"
+],
+"vendor/three.core.min.js": [
+380922,
+"e5a824c8ec97"
+],
+"vendor/three.module.min.js": [
+355116,
+"0f8604950690"
+]
+},
+"varlik": {
+"assets/font/barlow-latin-400.woff2": [
+22300,
+"d03a7a5f6b74"
+],
+"assets/font/barlow-latin-600.woff2": [
+22984,
+"f158417e9207"
+],
+"assets/font/barlow-latin-ext-400.woff2": [
+14448,
+"a11398bc7ca9"
+],
+"assets/font/barlow-latin-ext-600.woff2": [
+14848,
+"5a58c6c9887c"
+],
+"assets/geo/abasi.json": [
+96343,
+"fda7e0a8d9c7"
+],
+"assets/geo/abasi_lo.json": [
+62078,
+"5878f1b96df3"
+],
+"assets/geo/ast0_0.json": [
+63447,
+"6f66ac9855a5"
+],
+"assets/geo/ast0_1.json": [
+12692,
+"8baa150ead76"
+],
+"assets/geo/ast0_2.json": [
+2402,
+"d67f76fb8b05"
+],
+"assets/geo/ast1_0.json": [
+67787,
+"cdc81cc339bb"
+],
+"assets/geo/ast1_1.json": [
+13392,
+"f65a20888174"
+],
+"assets/geo/ast1_2.json": [
+2497,
+"6a7dfde53eef"
+],
+"assets/geo/ast2_0.json": [
+62831,
+"ce530c64f7aa"
+],
+"assets/geo/ast2_1.json": [
+12424,
+"888317c1e389"
+],
+"assets/geo/ast2_2.json": [
+2342,
+"b39a514564d4"
+],
+"assets/geo/ast3_0.json": [
+65710,
+"4a3b162bb0be"
+],
+"assets/geo/ast3_1.json": [
+13263,
+"9e4944d0b8cf"
+],
+"assets/geo/ast3_2.json": [
+2417,
+"3a19d08e6390"
+],
+"assets/geo/ast4_0.json": [
+69670,
+"f1bb4ef5e514"
+],
+"assets/geo/ast4_1.json": [
+13768,
+"ef34c6815786"
+],
+"assets/geo/ast4_2.json": [
+2340,
+"8b859488040d"
+],
+"assets/geo/cekirdek.json": [
+14876,
+"e715a8c0dee1"
+],
+"assets/geo/deb0.json": [
+16236,
+"94fadfa03812"
+],
+"assets/geo/deb1.json": [
+3565,
+"0f8e0aee2be1"
+],
+"assets/geo/deb2.json": [
+1796,
+"949d3260bbd1"
+],
+"assets/geo/deb3.json": [
+5854,
+"eb2f773b6ec5"
+],
+"assets/geo/erlik.json": [
+1070638,
+"1c93bd3c2f62"
+],
+"assets/geo/gateway.json": [
+1190221,
+"4f796983faf8"
+],
+"assets/geo/gateway_lo.json": [
+750096,
+"70e7e834e3bc"
+],
+"assets/geo/iss.json": [
+5528693,
+"42ec0120594c"
+],
+"assets/geo/iss_lo.json": [
+2799326,
+"52aa25cea50c"
+],
+"assets/geo/kervan.json": [
+365165,
+"f082fd549569"
+],
+"assets/geo/kokpit.json": [
+116896,
+"608980c47ba6"
+],
+"assets/geo/kormos.json": [
+26911,
+"a1b309656e07"
+],
+"assets/geo/kormos_lo.json": [
+15851,
+"73df3b9e7424"
+],
+"assets/geo/missile.json": [
+4024,
+"8a8f12d53a8f"
+],
+"assets/geo/poyraz.json": [
+143387,
+"0ea03d9a126b"
+],
+"assets/geo/role.json": [
+117955,
+"52d1684046dc"
+],
+"assets/geo/turret_b.json": [
+9685,
+"2535ec31a358"
+],
+"assets/geo/turret_h.json": [
+10525,
+"493e1048c578"
+],
+"assets/geo/yek.json": [
+108041,
+"0fffbb3118dd"
+],
+"assets/geo/yek_lo.json": [
+45306,
+"8d102bae0b07"
+],
+"assets/snd/amb.mp3": [
+652584,
+"05b11e833938"
+],
+"assets/snd/boost.mp3": [
+41421,
+"bcb50b5306c1"
+],
+"assets/snd/cabin.mp3": [
+31103,
+"b310028835ed"
+],
+"assets/snd/charge.mp3": [
+11015,
+"d06f913e2420"
+],
+"assets/snd/cmb.mp3": [
+652584,
+"dc8bb019ee70"
+],
+"assets/snd/engine.mp3": [
+41421,
+"ac264a673d4e"
+],
+"assets/snd/expl0.mp3": [
+30973,
+"0623e6f49901"
+],
+"assets/snd/expl1.mp3": [
+30973,
+"24a54eab8ddf"
+],
+"assets/snd/expl2.mp3": [
+37451,
+"0755d9cc6393"
+],
+"assets/snd/gun0.mp3": [
+3518,
+"fde2bbe5ced1"
+],
+"assets/snd/gun1.mp3": [
+3518,
+"6629c40c7f9e"
+],
+"assets/snd/gun2.mp3": [
+3518,
+"8f84b2a103ff"
+],
+"assets/snd/gun_e.mp3": [
+2969,
+"b51c65462fcf"
+],
+"assets/snd/hull0.mp3": [
+4432,
+"edd34b289b17"
+],
+"assets/snd/hull1.mp3": [
+4432,
+"3e0ccc7c6874"
+],
+"assets/snd/missile.mp3": [
+21359,
+"957f8e6abc95"
+],
+"assets/snd/rail.mp3": [
+13418,
+"fd26546bcb5e"
+],
+"assets/snd/shield.mp3": [
+4067,
+"043b82f333e9"
+],
+"assets/snd/v_f_dead.mp3": [
+13706,
+"95d194fb21e1"
+],
+"assets/snd/v_f_iss.mp3": [
+9474,
+"04079b5d3029"
+],
+"assets/snd/v_f_kervan.mp3": [
+19662,
+"52c3e89b2c48"
+],
+"assets/snd/v_g_area.mp3": [
+14803,
+"d074624b092f"
+],
+"assets/snd/v_g_base.mp3": [
+12922,
+"61a5d2e7339a"
+],
+"assets/snd/v_g_coll.mp3": [
+9317,
+"91bcad346d92"
+],
+"assets/snd/v_g_contact.mp3": [
+10885,
+"517a3c083c02"
+],
+"assets/snd/v_g_heat.mp3": [
+9944,
+"cad226158bec"
+],
+"assets/snd/v_g_hull20.mp3": [
+10258,
+"57d41a3ef880"
+],
+"assets/snd/v_g_hull50.mp3": [
+11982,
+"2d18812a3f21"
+],
+"assets/snd/v_g_lock.mp3": [
+7907,
+"20c9d8e85e10"
+],
+"assets/snd/v_g_missile.mp3": [
+11198,
+"b35dadeb2b06"
+],
+"assets/snd/v_g_shield.mp3": [
+8377,
+"4a0e9a9902ec"
+],
+"assets/snd/v_g_shieldup.mp3": [
+9474,
+"86b15b1f31b3"
+],
+"assets/snd/v_m1_1.mp3": [
+35335,
+"31c658c2c44e"
+],
+"assets/snd/v_m1_10.mp3": [
+29536,
+"0f7d82c47c0c"
+],
+"assets/snd/v_m1_2.mp3": [
+19662,
+"c71ba6217072"
+],
+"assets/snd/v_m1_3.mp3": [
+18408,
+"bfff1db0295e"
+],
+"assets/snd/v_m1_4.mp3": [
+30320,
+"981d70c70805"
+],
+"assets/snd/v_m1_5.mp3": [
+28596,
+"1d1a081be101"
+],
+"assets/snd/v_m1_6.mp3": [
+31887,
+"a73e17ba0b06"
+],
+"assets/snd/v_m1_7.mp3": [
+24991,
+"43d9e659f232"
+],
+"assets/snd/v_m1_8.mp3": [
+28439,
+"70c14f6a753e"
+],
+"assets/snd/v_m1_9.mp3": [
+24521,
+"cb71097ab301"
+],
+"assets/snd/v_m2_1.mp3": [
+36119,
+"2059bd54b8f4"
+],
+"assets/snd/v_m2_2.mp3": [
+25931,
+"3a27e2a04fb8"
+],
+"assets/snd/v_m2_3.mp3": [
+15430,
+"d75e84dafa9e"
+],
+"assets/snd/v_m2_4.mp3": [
+15117,
+"7d49e8745a14"
+],
+"assets/snd/v_m2_5.mp3": [
+29066,
+"4f0e101e5bd6"
+],
+"assets/snd/v_m2_6.mp3": [
+28439,
+"68c16ca1c572"
+],
+"assets/snd/v_m2_7.mp3": [
+19192,
+"3a8488aec16c"
+],
+"assets/snd/v_m3_1.mp3": [
+31887,
+"c261d2eb65a6"
+],
+"assets/snd/v_m3_2.mp3": [
+21699,
+"8b145256bcff"
+],
+"assets/snd/v_m3_3.mp3": [
+11982,
+"eba0790d5b94"
+],
+"assets/snd/v_m3_4.mp3": [
+13549,
+"f88c6ca943d1"
+],
+"assets/snd/v_m3_5.mp3": [
+27342,
+"7ab9774d3244"
+],
+"assets/snd/v_m3_6.mp3": [
+19662,
+"23efeb57d40f"
+],
+"assets/snd/v_m3_7.mp3": [
+25931,
+"3f1589cc6420"
+],
+"assets/snd/v_m3_8.mp3": [
+25775,
+"894305ccfd68"
+],
+"assets/snd/v_m4_1.mp3": [
+23737,
+"57cec92dd2ea"
+],
+"assets/snd/v_m4_2.mp3": [
+22326,
+"0539a403c067"
+],
+"assets/snd/v_m4_3.mp3": [
+15430,
+"dfb34b2a6333"
+],
+"assets/snd/v_m4_4.mp3": [
+26715,
+"64b1d61d769c"
+],
+"assets/snd/v_m4_5.mp3": [
+18721,
+"395e2c3df78d"
+],
+"assets/snd/v_m4_6.mp3": [
+25304,
+"271b6f77ada9"
+],
+"assets/snd/v_m4_7.mp3": [
+11825,
+"b6ed52f32c07"
+],
+"assets/snd/v_m4_8.mp3": [
+26245,
+"375595309170"
+],
+"assets/snd/v_m5_1.mp3": [
+32514,
+"62f90fd01b11"
+],
+"assets/snd/v_m5_2.mp3": [
+21386,
+"ecafc1ad1dcf"
+],
+"assets/snd/v_m5_3.mp3": [
+29223,
+"595900ef146c"
+],
+"assets/snd/v_m5_4.mp3": [
+23110,
+"42ea5cf75b65"
+],
+"assets/snd/v_m5_5.mp3": [
+27342,
+"d50f4b82caa2"
+],
+"assets/snd/v_m5_6.mp3": [
+18095,
+"f33374c0c4cf"
+],
+"assets/snd/v_m5_7.mp3": [
+20446,
+"701e11ccb261"
+],
+"assets/snd/v_m5_8.mp3": [
+15900,
+"7e882871d961"
+],
+"assets/snd/v_m5_9.mp3": [
+13549,
+"e9f6a8858843"
+],
+"assets/snd/v_s_wave.mp3": [
+13549,
+"fe1c5069fc07"
+],
+"assets/snd/warpin.mp3": [
+8821,
+"3d41a19d5dba"
+],
+"assets/stars.json": [
+124367,
+"46671ed51cc6"
+],
+"assets/tex/earth_cloud.jpg": [
+7176600,
+"49df0e310ec7"
+],
+"assets/tex/earth_cloud_lo.jpg": [
+2108589,
+"4676335d1b53"
+],
+"assets/tex/earth_data.jpg": [
+1111651,
+"220dbfff36b2"
+],
+"assets/tex/earth_day.jpg": [
+791932,
+"83e4719b3467"
+],
+"assets/tex/gateway_a.jpg": [
+636636,
+"5abb9e7d6329"
+],
+"assets/tex/gateway_m.jpg": [
+203910,
+"94f30b48e856"
+],
+"assets/tex/gateway_n.jpg": [
+1242421,
+"59de02068563"
+],
+"assets/tex/hull_d.jpg": [
+1883397,
+"ff29bb5863b3"
+],
+"assets/tex/hull_n.jpg": [
+533104,
+"0f99ede03718"
+],
+"assets/tex/iss_a.jpg": [
+1855690,
+"de9c6019de39"
+],
+"assets/tex/iss_m.jpg": [
+383920,
+"f172a3b93edd"
+],
+"assets/tex/iss_n.jpg": [
+1649382,
+"1d3079ba3049"
+],
+"assets/tex/mars.jpg": [
+1292415,
+"4daca5fca80b"
+],
+"assets/tex/mars_n.jpg": [
+880046,
+"eebb7df503fd"
+],
+"assets/tex/milky.jpg": [
+384648,
+"1373b3147e20"
+],
+"assets/tex/moon.jpg": [
+2710422,
+"d8236489077f"
+],
+"assets/tex/moon_n.jpg": [
+3037534,
+"7e48e0926164"
+],
+"assets/tex/moonfar.jpg": [
+153873,
+"bf4ef56d898c"
+],
+"assets/tex/phobos.jpg": [
+96455,
+"cc653c333800"
+],
+"assets/tex/poyraz_a.jpg": [
+1269981,
+"6aea38f1e75f"
+],
+"assets/tex/poyraz_e.jpg": [
+19694,
+"87e52b8f2f49"
+],
+"assets/tex/poyraz_n.jpg": [
+574035,
+"a7ed1688cdf6"
+],
+"assets/tex/poyraz_o.jpg": [
+635764,
+"25fa224cf660"
+],
+"assets/tex/ring.png": [
+23179,
+"17ebac0250b0"
+],
+"assets/tex/rock_d.jpg": [
+563124,
+"a569176cd969"
+],
+"assets/tex/rock_n.jpg": [
+785675,
+"2ce893fc0cb6"
+],
+"assets/tex/saturn.jpg": [
+133127,
+"6474b29c3702"
+],
+"assets/tex/titan.jpg": [
+5003,
+"540d339a6db7"
+],
+"assets/tex/tr_data.jpg": [
+1735687,
+"c56fe210dc7c"
+],
+"assets/tex/tr_day.jpg": [
+1240473,
+"6c0ea8cc3077"
+],
+"assets/tex/yek_a.jpg": [
+208014,
+"036278998a08"
+],
+"assets/tex/yek_e.jpg": [
+77373,
+"8a496948512a"
+],
+"assets/tex/yek_n.jpg": [
+398178,
+"967fb8d46b76"
+],
+"assets/tex/yek_o.jpg": [
+628187,
+"ae112b2c5380"
+]
+}
+}
