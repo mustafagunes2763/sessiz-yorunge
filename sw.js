@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma. SURUM satırını tools/surum.py yazar, elle değiştirme.
-const SURUM = '4372ae64a9';
+const SURUM = '1be22559d1';
 const KOD = 'sy-kod-' + SURUM, VARLIK = 'sy-varlik', OZET = '__ozet';
 // Cihazda diğer kalite sürümü yoksa yerine geçebilecek dosya
 const YEDEK = { 'geo/iss.json': 'geo/iss_lo.json', 'geo/iss_lo.json': 'geo/iss.json', 'geo/gateway.json': 'geo/gateway_lo.json', 'geo/gateway_lo.json': 'geo/gateway.json', 'tex/earth_cloud.jpg': 'tex/earth_cloud_lo.jpg', 'tex/earth_cloud_lo.jpg': 'tex/earth_cloud.jpg' };
